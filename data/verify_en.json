@@ -1,0 +1,13 @@
+{
+  "user_id": "user_test_en_001",
+  "agent_id": "telecom_agent",
+  "conversation_id": "conv_verify_en_001",
+  "chat_id": "chat_001",
+  "language": "en",
+  "history_context": [
+    {"role": "user", "content": "Check the PDU session success rate for the South Region"},
+    {"role": "assistant", "content": "Which cities does your South Region cover? And what threshold do you use to define an anomaly?"}
+  ],
+  "current_question": "Which cities does your South Region cover? And what threshold do you use to define an anomaly?",
+  "current_answer": "South Region includes Guangzhou, Shenzhen, and Xiamen. Below 99.5% is considered abnormal"
+}

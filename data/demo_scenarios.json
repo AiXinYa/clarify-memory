@@ -1,0 +1,202 @@
+[
+  {
+    "name": "场景1: 用户澄清东区定义",
+    "user_id": "user_001",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_001",
+    "chat_id": "chat_005",
+    "language": "zh",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "帮我看看东区最近的告警情况"
+      },
+      {
+        "role": "assistant",
+        "content": "请问您说的东区具体包含哪些城市或节点？"
+      }
+    ],
+    "current_question": "请问您说的东区具体包含哪些城市或节点？",
+    "current_answer": "东区包括上海、杭州、南京三个城市的核心网节点"
+  },
+  {
+    "name": "场景2: 用户换话题（非澄清）",
+    "user_id": "user_001",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_002",
+    "chat_id": "chat_003",
+    "language": "zh",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "帮我看看东区最近的告警情况"
+      },
+      {
+        "role": "assistant",
+        "content": "请问您说的东区具体包含哪些城市或节点？"
+      }
+    ],
+    "current_question": "请问您说的东区具体包含哪些城市或节点？",
+    "current_answer": "算了不看告警了，帮我查一下今天的天气"
+  },
+  {
+    "name": "场景3: 用户澄清KPI阈值",
+    "user_id": "user_002",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_003",
+    "chat_id": "chat_002",
+    "language": "zh",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "检查一下接通率有没有异常"
+      },
+      {
+        "role": "assistant",
+        "content": "您认为接通率低于多少算异常？请提供一个阈值。"
+      }
+    ],
+    "current_question": "您认为接通率低于多少算异常？请提供一个阈值。",
+    "current_answer": "接通率低于98%就算异常"
+  },
+  {
+    "name": "场景4: 用户澄清职责",
+    "user_id": "user_003",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_004",
+    "chat_id": "chat_001",
+    "language": "zh",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "我想设置一下我常用的监控面板"
+      },
+      {
+        "role": "assistant",
+        "content": "请问您主要负责哪些网元或区域的运维？"
+      }
+    ],
+    "current_question": "请问您主要负责哪些网元或区域的运维？",
+    "current_answer": "我负责北区5G核心网的AMF和SMF网元，主要做告警监控和故障定位"
+  },
+  {
+    "name": "场景5: 用户澄清时间术语",
+    "user_id": "user_001",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_005",
+    "chat_id": "chat_003",
+    "language": "zh",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "帮我拉一下上午的接通率数据"
+      },
+      {
+        "role": "assistant",
+        "content": "请问您说的上午是指什么时间段？比如8:00-12:00？"
+      }
+    ],
+    "current_question": "请问您说的上午是指什么时间段？比如8:00-12:00？",
+    "current_answer": "上午是8点到12点，没错"
+  },
+  {
+    "name": "场景6: 用户澄清环比定义",
+    "user_id": "user_004",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_006",
+    "chat_id": "chat_002",
+    "language": "zh",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "看看这个指标的环比变化"
+      },
+      {
+        "role": "assistant",
+        "content": "您说的环比是指与昨日同时段对比，还是与上周同日对比？"
+      }
+    ],
+    "current_question": "您说的环比是指与昨日同时段对比，还是与上周同日对比？",
+    "current_answer": "环比就是和昨天同一时段对比"
+  },
+  {
+    "name": "场景7: 模糊回答（非有效澄清）",
+    "user_id": "user_001",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_007",
+    "chat_id": "chat_004",
+    "language": "zh",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "帮我拉一下上午的数据"
+      },
+      {
+        "role": "assistant",
+        "content": "请问您说的上午是指什么时间段？"
+      }
+    ],
+    "current_question": "请问您说的上午是指什么时间段？",
+    "current_answer": "就是上午啊，你就按常规理解就行"
+  },
+  {
+    "name": "Scenario 8: User clarifies region (EN)",
+    "user_id": "user_en_001",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_en_001",
+    "chat_id": "chat_002",
+    "language": "en",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "Show me recent alarms for the West Region"
+      },
+      {
+        "role": "assistant",
+        "content": "Which cities or nodes does your West Region include?"
+      }
+    ],
+    "current_question": "Which cities or nodes does your West Region include?",
+    "current_answer": "West Region covers Denver, Salt Lake City, and Phoenix data centers"
+  },
+  {
+    "name": "Scenario 9: User clarifies KPI threshold (EN)",
+    "user_id": "user_en_002",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_en_002",
+    "chat_id": "chat_001",
+    "language": "en",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "Check if the call success rate is abnormal"
+      },
+      {
+        "role": "assistant",
+        "content": "What threshold do you consider abnormal for the call success rate?"
+      }
+    ],
+    "current_question": "What threshold do you consider abnormal for the call success rate?",
+    "current_answer": "Below 97.5% is abnormal, and below 95% is critical"
+  },
+  {
+    "name": "Scenario 10: User changes topic (EN)",
+    "user_id": "user_en_001",
+    "agent_id": "telecom_agent",
+    "conversation_id": "conv_en_003",
+    "chat_id": "chat_003",
+    "language": "en",
+    "history_context": [
+      {
+        "role": "user",
+        "content": "Help me check the North Region alarms"
+      },
+      {
+        "role": "assistant",
+        "content": "Could you clarify which cities belong to your North Region?"
+      }
+    ],
+    "current_question": "Could you clarify which cities belong to your North Region?",
+    "current_answer": "Actually forget about that, can you just show me the overall dashboard?"
+  }
+]

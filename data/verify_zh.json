@@ -1,0 +1,13 @@
+{
+  "user_id": "user_test_001",
+  "agent_id": "telecom_agent",
+  "conversation_id": "conv_verify_001",
+  "chat_id": "chat_001",
+  "language": "zh",
+  "history_context": [
+    {"role": "user", "content": "帮我查一下北区最近一周的AMF注册成功率趋势"},
+    {"role": "assistant", "content": "请问您说的"北区"具体包含哪些城市？另外，注册成功率低于多少您认为是异常？"}
+  ],
+  "current_question": "请问您说的"北区"具体包含哪些城市？另外，注册成功率低于多少您认为是异常？",
+  "current_answer": "北区包括北京、天津、石家庄和太原。注册成功率低于99.2%就算异常"
+}
